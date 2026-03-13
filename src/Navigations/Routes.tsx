@@ -14,6 +14,7 @@ import OutletDetailScreen from '../screens/OutletDetailScreen';
 import AddToCartScreen from '../screens/AddToCartScreen';
 import OrderHistoryScreen from '../screens/OrderHistoryScreen';
 import TakeOrderScreen from '../screens/TakeOrderScreen';
+import CalendarAndTabsScreen from '../screens/CalendarAndTabsScreen'
 
 const Stack = createNativeStackNavigator();
 const Routes = () => {
@@ -37,6 +38,7 @@ const Routes = () => {
         <Stack.Screen name="AddToCart" component={AddToCartScreen} />
         <Stack.Screen name="OrderHistory" component={OrderHistoryScreen} />
         <Stack.Screen name="TakeOrder" component={TakeOrderScreen} />
+        <Stack.Screen name="CalendarAndTabs" component={CalendarAndTabsScreen} />
       </Stack.Navigator>
 
       <CustomDrawer

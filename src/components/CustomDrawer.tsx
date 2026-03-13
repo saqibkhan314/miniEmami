@@ -237,9 +237,22 @@ export const CustomDrawer = ({ visible, onClose }) => {
             }}
           >
             <View style={styles.iconBox}>
-              <MaterialCommunityIcons name='calendar-today' size={22} color="#1a3c8f" />
+              <MaterialCommunityIcons name='calendar' size={22} color="#1a3c8f" />
             </View>
             <Text style={styles.menuLabel}>Beat Day</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.menuItem}
+            activeOpacity={0.7}
+            onPress={() => {
+              navigation.navigate('CalendarAndTabs')
+              onClose()
+            }}
+          >
+            <View style={styles.iconBox}>
+              <MaterialCommunityIcons name='calendar-today' size={22} color="#1a3c8f" />
+            </View>
+            <Text style={styles.menuLabel}>Calendar and Tabs</Text>
           </TouchableOpacity>
         </View>
 
